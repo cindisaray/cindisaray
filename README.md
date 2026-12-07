@@ -253,7 +253,7 @@ learning journey and growing technical skills.
 
 - First-generation Mexican American.
 - Bilingual in English and Spanish.
-- Cat mom of two.
+- Mom of two cats and a dog.
 - Lover of planners and all things organization.
 - Always finding new things to learn.
 
